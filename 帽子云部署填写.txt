@@ -1,0 +1,29 @@
+帽子云部署填写（2026-12-06）
+
+本地项目：F:\iwen-codex\codex-bingbingjianli\作品集\网站\弟弟作品集网站
+GitHub 仓库：https://github.com/min-lfl/-------1
+
+先把本地修改提交并推送到 GitHub 的 main 分支。
+GitHub 网页最外层应能看到 public、scripts、package.json 和 package-lock.json。
+dist 不需要上传；帽子云会执行构建命令生成它。
+
+在“新建 → 静态网站”页面填写：
+
+应用名称：wenbinworks（如被占用，可改为 wenbinworks2026）
+部署来源：GitHub
+代码仓库：选择 min-lfl/-------1
+分支：main
+根目录：留空
+构建命令：npm run build
+输出目录：dist
+构建环境变量：不填
+
+注意：根目录是仓库内部路径，不能填电脑上的 F:\ 路径。
+当前仓库最外层已有 package.json，因此根目录留空，也不用填“弟弟作品集网站”或 public。
+应用名称使用 4～20 位小写英文字母和数字；创建后不可修改。
+
+填好后点击“部署”，在确认框确认。
+等待部署成功，再在应用详情页点“访问”，即可获取平台分配的 .maozi.io 网址。
+如果构建失败，把部署日志发给 Codex；不要随意修改路径或命令。
+
+官方文档：https://www.maoziyun.com/docs/apps/static
